@@ -2,21 +2,16 @@
 
 在代码与生活之间，慢慢探寻自己的形状。
 
-## Main projects
+**[访问我的个人主页 →](https://shika-home.pages.dev/)**
 
-### [InstantRead](https://github.com/ShikaC/InstantRead)
+## Projects
 
-本地优先的 Android 阅读器，支持 HTML、Markdown、TXT 与 ZIP 网页包离线阅读。
+### [Glossae](https://github.com/ShikaC/Glossae)
+
+面向 macOS 与 Windows 的本地优先桌面阅读助手。划词即可发起解释、翻译、总结与润色，支持截图 OCR、联网查证，并将审核后的术语沉淀到本地知识库与 Obsidian。
 
 ### [jx3-qqbot-public](https://github.com/ShikaC/jx3-qqbot-public)
 
 剑网三 QQ 机器人一键安装整合包，基于 AstrBot、JX3 插件与 NapCat。
-
-<details>
-<summary>Earlier projects and experiments (1)</summary>
-
-- **Recommendation:** [Music_recommendation_system](https://github.com/ShikaC/Music_recommendation_system)（基于用户和项目的音乐推荐系统）
-
-</details>
 
 ![ShikaC's 30-day github activity graph](./assets/activity-graph.svg)
